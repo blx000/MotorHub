@@ -1,0 +1,9 @@
+node_modules/
+dist/
+Source/frontend/dist/
+.env
+.DS_Store
+coverage/
+*.log
+Source/client/dist/
+Documents/rendered_report/
