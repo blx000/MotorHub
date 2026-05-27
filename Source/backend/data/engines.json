@@ -1,0 +1,67 @@
+[
+  {
+    "id": "engine-zmz-409",
+    "model": "ZMZ-409",
+    "manufacturer": "ЗМЗ",
+    "fuelType": "gasoline",
+    "powerHp": 143,
+    "volumeLiters": 2.7,
+    "purpose": "car",
+    "price": 210000,
+    "status": "available",
+    "createdAt": "2026-06-01T09:00:00Z",
+    "updatedAt": "2026-06-01T09:00:00Z"
+  },
+  {
+    "id": "engine-yamz-534",
+    "model": "YaMZ-534",
+    "manufacturer": "ЯМЗ",
+    "fuelType": "diesel",
+    "powerHp": 190,
+    "volumeLiters": 4.4,
+    "purpose": "truck",
+    "price": 520000,
+    "status": "order",
+    "createdAt": "2026-06-01T09:10:00Z",
+    "updatedAt": "2026-06-01T09:10:00Z"
+  },
+  {
+    "id": "engine-em-150",
+    "model": "EM-150",
+    "manufacturer": "ElectroDrive",
+    "fuelType": "electric",
+    "powerHp": 150,
+    "volumeLiters": null,
+    "purpose": "car",
+    "price": 430000,
+    "status": "available",
+    "createdAt": "2026-06-01T09:20:00Z",
+    "updatedAt": "2026-06-01T09:20:00Z"
+  },
+  {
+    "id": "engine-d-245",
+    "model": "D-245",
+    "manufacturer": "ММЗ",
+    "fuelType": "diesel",
+    "powerHp": 122,
+    "volumeLiters": 4.75,
+    "purpose": "special",
+    "price": 390000,
+    "status": "available",
+    "createdAt": "2026-06-01T09:30:00Z",
+    "updatedAt": "2026-06-01T09:30:00Z"
+  },
+  {
+    "id": "engine-hybrid-x20",
+    "model": "Hybrid X20",
+    "manufacturer": "MotorTech",
+    "fuelType": "hybrid",
+    "powerHp": 180,
+    "volumeLiters": 2.0,
+    "purpose": "car",
+    "price": 610000,
+    "status": "order",
+    "createdAt": "2026-06-01T09:40:00Z",
+    "updatedAt": "2026-06-01T09:40:00Z"
+  }
+]
