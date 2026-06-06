@@ -1,0 +1,9 @@
+[
+    {
+        "id": "audit-001",
+        "event": "CREATE_SELECTION_REQUEST",
+        "requestId": "request-001",
+        "userId": "user-client",
+        "createdAt": "2026-06-01T10:00:00Z"
+    }
+]

@@ -1,0 +1,15 @@
+[
+    {
+        "id": "request-001",
+        "userId": "user-client",
+        "fuelType": "diesel",
+        "minPowerHp": 100,
+        "maxBudget": 450000,
+        "purpose": "special",
+        "maxVolumeLiters": null,
+        "matchedEngineIds": [
+            "engine-d-245"
+        ],
+        "createdAt": "2026-06-01T10:00:00Z"
+    }
+]
